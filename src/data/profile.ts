@@ -19,6 +19,8 @@ export interface Project {
   description: string;
   tech: string[];
   repo: string;
+  /** Optional live demo URL; only set when a working demo exists. */
+  demo?: string;
 }
 
 export interface SkillGroup {
@@ -170,6 +172,7 @@ export const projects: Project[] = [
       'A playful static web app that generates random stories from selectable sentence parts, with accessible output and a clean, responsive layout.',
     tech: ['HTML', 'CSS', 'JavaScript'],
     repo: 'https://github.com/gandhiyakshi123/see-n-say-storymaker',
+    demo: 'https://gandhiyakshi123.github.io/see-n-say-storymaker/',
   },
   {
     name: 'My To-Do Lists',
@@ -178,6 +181,7 @@ export const projects: Project[] = [
       'A browser-based to-do list with add, check, and delete actions, Enter-key support, and localStorage persistence so tasks survive a refresh.',
     tech: ['HTML', 'CSS', 'JavaScript'],
     repo: 'https://github.com/gandhiyakshi123/My-TO-DO-LISTS',
+    demo: 'https://gandhiyakshi123.github.io/My-TO-DO-LISTS/',
   },
   {
     name: 'Movies Reviews API',

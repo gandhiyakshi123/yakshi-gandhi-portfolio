@@ -149,15 +149,30 @@ const tag =
                   <li class={tag}>{item}</li>
                 ))}
               </ul>
-              <a
-                href={project.repo}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="mt-5 text-sm font-semibold text-indigo-600 hover:text-indigo-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded dark:text-indigo-400"
-                aria-label={`View ${project.name} on GitHub (opens in a new tab)`}
-              >
-                View on GitHub →
-              </a>
+              <div class="mt-5 flex flex-wrap items-center gap-3">
+                {
+                  project.demo && (
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex min-h-11 items-center rounded-full bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900"
+                      aria-label={`Open the live demo of ${project.name} (opens in a new tab)`}
+                    >
+                      Live Demo
+                    </a>
+                  )
+                }
+                <a
+                  href={project.repo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex min-h-11 items-center rounded px-1 text-sm font-semibold text-indigo-600 hover:text-indigo-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:text-indigo-400"
+                  aria-label={`View ${project.name} on GitHub (opens in a new tab)`}
+                >
+                  View on GitHub →
+                </a>
+              </div>
             </article>
           ))
         }
